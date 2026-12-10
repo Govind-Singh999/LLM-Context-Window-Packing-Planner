@@ -1,0 +1,11 @@
+{
+  "included": [
+    "a",
+    "c"
+  ],
+  "skipped": [
+    "b"
+  ],
+  "remaining_tokens": 0,
+  "used_tokens": 10
+}

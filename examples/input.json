@@ -1,0 +1,18 @@
+{
+  "window": 10,
+  "reserved": 2,
+  "chunks": [
+    {
+      "id": "a",
+      "tokens": 6
+    },
+    {
+      "id": "b",
+      "tokens": 3
+    },
+    {
+      "id": "c",
+      "tokens": 2
+    }
+  ]
+}
